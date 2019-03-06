@@ -2,6 +2,7 @@
 
 - [ ] Computer + adaptateur alimentation secteur
 - [ ] Adaptateur ordi⟶HDMI (x1 ou x2)
+- [ ] T-shirt!
 
 ### Electricité
 
