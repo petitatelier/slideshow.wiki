@@ -1,1 +1,1 @@
-Welcome to the slideshow wiki!
+* [Checklist matériel](Checklist-matériel) pour une présentation
